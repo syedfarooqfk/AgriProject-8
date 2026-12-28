@@ -1,0 +1,16 @@
+
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+
+venv/
+.venv/
+
+database/*.db
+instance/
+
+static/images/upload_*
+!static/images/upload_*.svg
