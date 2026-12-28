@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # AgriConnect v3
 
 AgriConnect is a Flask marketplace prototype for direct farmer-to-buyer crop sales. It separates verified market observations from synthetic examples, treats forecasts as estimates, and never adds an automatic platform commission. Farmers control asking prices; exceptional prices can be submitted for moderation.
@@ -56,6 +55,3 @@ The project stores only the last four digits entered in the ID field; never subm
 - `flask --app app run-subscriptions` — generate due order requests; it does not charge a payment mandate.
 - `flask --app app backup-db` — copy SQLite database to timestamped backup.
 - `flask --app app reset-db --yes` — explicit destructive reset after backup.
-=======
-# AgriProject-8
->>>>>>> 7fc6f9556b5472591d13f65beaa9c0e9e8101a08
